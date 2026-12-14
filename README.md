@@ -252,9 +252,7 @@ OLTP System  ──ETL (SSIS)──►  OLAP System  ──►  SQL Server Analy
 **Mohammed Mamdouh**  
 *Data & Analytics Engineer*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/mahmoud-mamdouh-324125220/](https://www.linkedin.com/in/mohammed-mamdouh-986976224/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3ByVhuc281R%2Fe78cztY2fw8A%3D%3D))
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)]([https://github.com/Mahmooo0od](https://github.com/Mamdo0uh))
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:mamdouhd845@gmail.com)
+
 
 </div>
 
