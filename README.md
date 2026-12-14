@@ -81,7 +81,7 @@ MasrRetail-DWH-Governance-Framework/
 │
 ├── 📊 MasrRetail_DWH_DataGovernance.xlsx                 # Main governance document
 │
-├── 🗄️ MasrRetail_DWH.bak                                 # SQL Server DWH backup
+├── 🗄️ Data Sources                                       # SQL Server DWH backup
 │
 ├── 🖼️ Data_Lineagell.jpg                                 # Data Lineage diagram
 │
